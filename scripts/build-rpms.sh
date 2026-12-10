@@ -2,7 +2,7 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 TOP="$ROOT/rpm"
-OUT="${COMPOSE_DIR:-/var/tmp/prodaricos-packages-compose}/rpms"
+OUT="${COMPOSE_DIR:-/var/tmp/prodaric-packages-compose}/rpms"
 LOGOS_SRC="$ROOT/rpm/SOURCES/prodaric-logos"
 mkdir -p "$TOP"/{BUILD,BUILDROOT,RPMS,SRPMS,SOURCES} "$OUT"
 rm -rf "$OUT"/* "$TOP/RPMS"/*

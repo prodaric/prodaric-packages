@@ -1,27 +1,31 @@
-# prodaricos-packages
+# prodaric-packages
 
-Canal DNF de **paquetes propios** de [ProdaricOS](https://github.com/prodaric/ProdaricOS).
+Fuente de los **paquetes individuales** de [ProdaricOS](https://github.com/prodaric/ProdaricOS) y canal DNF publicado en GitHub Pages.
 
-Este repositorio no es la distribución ni la imagen ISO. Aquí viven los SPECS, SOURCES, scripts de construcción del repositorio y la publicación en GitHub Pages del índice DNF.
+Este repositorio no es la distribución ni la imagen ISO. Aquí viven los SPECS, SOURCES, scripts de construcción y la publicación del índice DNF. El metaproyecto de distro (kickstart, compose, verify, ediciones) vive en [prodaric/ProdaricOS](https://github.com/prodaric/ProdaricOS).
 
 ## Qué publica
 
-- `prodaric-release` — identidad del sistema
-- `prodaric-repos` — archivo `/etc/yum.repos.d/prodaric.repo`
-- `prodaric-logos` — wallpaper, logos de GDM/login y tema GRUB (assets mock hasta el diseño final)
+| Paquete | Rol | Copr (previsto) |
+| --- | --- | --- |
+| `prodaric-release` | Identidad del sistema | `prodaric-release` |
+| `prodaric-repos` | Archivo `/etc/yum.repos.d/prodaric.repo` | `prodaric-repos` |
+| `prodaric-logos` | Wallpaper, logos GDM/login y tema GRUB | `prodaric-logos` |
 
-## URL del canal
+Layout Copr-ready: un árbol por paquete bajo `rpm/SPECS/` y `rpm/SOURCES/<paquete>/`. El mapeo paquete → paquete Copr es 1:1 (mismo nombre). En este ciclo no se despliega el proyecto Copr; el árbol y este README quedan listos para publicarlo.
+
+## URL del canal (GitHub Pages)
 
 ```
-https://prodaric.github.io/prodaricos-packages/45/$basearch/
+https://prodaric.github.io/prodaric-packages/45/$basearch/
 ```
 
-Índice: [https://prodaric.github.io/prodaricos-packages/](https://prodaric.github.io/prodaricos-packages/)
+Índice: [https://prodaric.github.io/prodaric-packages/](https://prodaric.github.io/prodaric-packages/)
 
 ```ini
 [prodaric]
 name=ProdaricOS — paquetes propios
-baseurl=https://prodaric.github.io/prodaricos-packages/45/$basearch/
+baseurl=https://prodaric.github.io/prodaric-packages/45/$basearch/
 enabled=1
 gpgcheck=0
 ```
@@ -33,8 +37,8 @@ gpgcheck=0
 ./scripts/build-repo.sh
 ```
 
-La salida Pages queda en `$COMPOSE_DIR/pages` (por defecto `/var/tmp/prodaricos-packages-compose/pages`).
+La salida Pages queda en `$COMPOSE_DIR/pages` (por defecto `/var/tmp/prodaric-packages-compose/pages`).
 
 ## Relación con la distro
 
-La ISO, las ediciones y el kickstart viven en [prodaric/ProdaricOS](https://github.com/prodaric/ProdaricOS). Este canal alimenta `dnf` con los RPM de marca propios.
+La ISO, las ediciones y el kickstart viven en el metaproyecto [prodaric/ProdaricOS](https://github.com/prodaric/ProdaricOS). Este canal alimenta `dnf` con los RPM de marca propios y será la fuente que se publique en Copr.
