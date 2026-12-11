@@ -1,16 +1,19 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img" aria-label="Prodaric OS mock login logo">
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" role="img" aria-labelledby="prodaric-login-title" focusable="false">
+  <title id="prodaric-login-title">Prodaric OS</title>
   <defs>
-    <linearGradient id="mark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fea032"/>
-      <stop offset="100%" stop-color="#fe7b05"/>
+    <linearGradient id="gear-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8d8d8"/>
+      <stop offset="45%" stop-color="#f2f2f2"/>
+      <stop offset="55%" stop-color="#8a8a8a"/>
+      <stop offset="100%" stop-color="#c4c4c4"/>
     </linearGradient>
   </defs>
-  <rect x="8" y="20" width="120" height="120" rx="24" fill="url(#mark)"/>
-  <rect x="32" y="92" width="72" height="18" rx="5" fill="#1a120c"/>
-  <rect x="32" y="68" width="52" height="18" rx="5" fill="#1a120c"/>
-  <rect x="32" y="44" width="32" height="18" rx="5" fill="#1a120c"/>
-  <text x="152" y="98" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="56" font-weight="700" fill="#fea032">Prodaric OS</text>
-
+  <g fill="url(#gear-metal)" transform="translate(70 80) scale(0.28)">
+    <path d="M-48-210 h96 v52 h40 v-28 h72 v88 h-28 v40 h52 v96 h-52 v40 h28 v88 h-72 v-28 h-40 v52 h-96 v-52 h-40 v28 h-72 v-88 h28 v-40 h-52 v-96 h52 v-40 h-28 v-88 h72 v28 h40 z"/>
+    <circle r="118" fill="#121212"/>
+    <circle r="78" fill="url(#gear-metal)"/>
+    <circle r="28" fill="#121212"/>
+    <rect x="-8" y="-78" width="16" height="42" rx="4" fill="#121212"/>
+  </g>
+  <text x="150" y="98" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="52" font-weight="700" fill="#e8e8e8">Prodaric OS</text>
 </svg>

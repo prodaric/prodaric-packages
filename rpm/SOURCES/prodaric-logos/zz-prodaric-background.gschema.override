@@ -2,14 +2,14 @@
 picture-uri='file:///usr/share/backgrounds/prodaric/prodaric-default.png'
 picture-uri-dark='file:///usr/share/backgrounds/prodaric/prodaric-default.png'
 picture-options='zoom'
-primary-color='#1a120c'
-secondary-color='#3d2412'
+primary-color='#1b1823'
+secondary-color='#12151a'
 
 [org.gnome.desktop.screensaver]
 picture-uri='file:///usr/share/backgrounds/prodaric/prodaric-default.png'
 picture-options='zoom'
-primary-color='#1a120c'
-secondary-color='#3d2412'
+primary-color='#1b1823'
+secondary-color='#12151a'
 
 [org.gnome.shell.extensions.background-logo]
 logo-file='/usr/share/prodaric/pixmaps/logo-gdm.svg'
