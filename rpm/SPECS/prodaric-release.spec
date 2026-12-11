@@ -1,13 +1,18 @@
 Name:           prodaric-release
 Version:        45
-Release:        15
+Release:        16
 Summary:        Identidad de ProdaricOS Workstation
 License:        MIT
 URL:            https://github.com/prodaric/ProdaricOS
 BuildArch:      noarch
 Source0:        os-release
 
+# El netinst F45 trae common 45-13; el host/updates ya van en 45-14.
+Provides:       fedora-release-identity = %{version}-13
+Provides:       fedora-release-identity = %{version}-14
 Provides:       fedora-release-identity = %{version}-%{release}
+Provides:       fedora-release-identity-workstation = %{version}-13
+Provides:       fedora-release-identity-workstation = %{version}-14
 Provides:       fedora-release-identity-workstation = %{version}-%{release}
 Obsoletes:      fedora-release-identity-workstation < 46
 Conflicts:      fedora-release-identity-workstation
@@ -26,6 +31,9 @@ install -D -m 0644 os-release %{buildroot}/usr/lib/os-release
 /usr/lib/os-release
 
 %changelog
+* Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-16
+- Provides de identidad para 45-13/45-14 (compose con netinst/anaconda)
+
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-15
 - Alineado con prodaric-repos 45-15 (repo en GitHub Pages)
 
