@@ -1,9 +1,10 @@
 Name:           prodaric-release
 Version:        45
-Release:        17
-Summary:        Identidad de ProdaricOS Workstation
+Release:        18
+Summary:        Identidad de Prodaric OS Workstation
 License:        MIT
 URL:            https://github.com/prodaric/ProdaricOS
+Vendor:         Coderic Corporation
 BuildArch:      noarch
 Source0:        os-release
 
@@ -18,8 +19,9 @@ Obsoletes:      fedora-release-identity-workstation < 46
 Conflicts:      fedora-release-identity-workstation
 
 %description
-Identidad de ProdaricOS Workstation. Distribución basada en Fedora,
-diseñada para empresas. Vida en Coderic Business.
+Identidad de Prodaric OS Workstation (Vendor: Coderic Corporation).
+Distribución basada en Fedora, diseñada para empresas. Vida en
+Coderic Business.
 
 %prep
 cp -a %{SOURCE0} .
@@ -31,6 +33,8 @@ install -D -m 0644 os-release %{buildroot}/usr/lib/os-release
 /usr/lib/os-release
 
 %changelog
+* Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-18
+- NAME/PRETTY_NAME Prodaric OS; Vendor Coderic Corporation
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-17
 - ID y DEFAULT_HOSTNAME pasan a prodaric (namespace de la casa)
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-16

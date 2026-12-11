@@ -1,10 +1,10 @@
-NAME="ProdaricOS"
+NAME="Prodaric OS"
 VERSION="45 (Workstation)"
 ID=prodaric
 ID_LIKE=fedora
 VERSION_ID=45
 PLATFORM_ID="platform:f45"
-PRETTY_NAME="ProdaricOS 45 (Workstation)"
+PRETTY_NAME="Prodaric OS 45 (Workstation)"
 ANSI_COLOR="0;38;2;0;102;153"
 HOME_URL="https://coderic.com/prodaric-os/"
 DOCUMENTATION_URL="https://github.com/prodaric/ProdaricOS"

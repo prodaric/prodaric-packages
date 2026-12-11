@@ -1,4 +1,5 @@
-# ProdaricOS GRUB theme (mock). Assets are placeholders; paths are stable.
+# Prodaric OS GRUB theme (mock). Assets are placeholders; paths are stable.
+
 desktop-image: "background.png"
 title-text: ""
 message-font: "DejaVu Sans Regular 16"

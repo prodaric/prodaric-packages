@@ -1,9 +1,10 @@
 Name:           prodaric-logos
 Version:        45
-Release:        2
-Summary:        Logos y fondos de ProdaricOS (GDM, Plymouth, GRUB)
+Release:        3
+Summary:        Logos y fondos de Prodaric OS (GDM, Plymouth, GRUB)
 License:        MIT
 URL:            https://github.com/prodaric/ProdaricOS
+Vendor:         Coderic Corporation
 BuildArch:      noarch
 Requires:       prodaric-release
 
@@ -14,11 +15,11 @@ Source3:        logo-gdm.svg
 Source4:        logo-login.png
 Source5:        logo-login.svg
 Source6:        logo-grub.png
-Source7:        prodaricos.xml
+Source7:        prodaric.xml
 Source8:        theme.txt
 Source9:        grub-logo.png
 Source10:       grub-background.png
-Source11:       zz-prodaricos-background.gschema.override
+Source11:       zz-prodaric-background.gschema.override
 Source12:       plymouth-watermark.png
 Source13:       system-gdm-logo.png
 Source14:       system-logo-white.png
@@ -35,8 +36,8 @@ Conflicts:      generic-logos
 
 %description
 Fondos, logos de GDM/login, watermark de Plymouth y tema GRUB de
-ProdaricOS. Provee system-logos y desplaza el paquete de logos del SO
-base. Los assets son provisionales; las rutas bajo /usr/share/prodaricos/
+Prodaric OS. Provee system-logos y desplaza el paquete de logos del SO
+base. Los assets son provisionales; las rutas bajo /usr/share/prodaric/
 son estables.
 
 %prep
@@ -47,11 +48,11 @@ cp -a %{SOURCE3} logo-gdm.svg
 cp -a %{SOURCE4} logo-login.png
 cp -a %{SOURCE5} logo-login.svg
 cp -a %{SOURCE6} logo-grub.png
-cp -a %{SOURCE7} prodaricos.xml
+cp -a %{SOURCE7} prodaric.xml
 cp -a %{SOURCE8} theme.txt
 cp -a %{SOURCE9} grub-logo.png
 cp -a %{SOURCE10} grub-background.png
-cp -a %{SOURCE11} zz-prodaricos-background.gschema.override
+cp -a %{SOURCE11} zz-prodaric-background.gschema.override
 cp -a %{SOURCE12} plymouth-watermark.png
 cp -a %{SOURCE13} system-gdm-logo.png
 cp -a %{SOURCE14} system-logo-white.png
@@ -59,19 +60,19 @@ cp -a %{SOURCE15} charge-throbber.png
 cp -a %{SOURCE16} charge-progress.png
 
 %install
-install -D -m 0644 wallpaper.png %{buildroot}/usr/share/backgrounds/prodaricos/prodaricos-default.png
-install -D -m 0644 wallpaper.svg %{buildroot}/usr/share/backgrounds/prodaricos/prodaricos-default.svg
-install -D -m 0644 prodaricos.xml %{buildroot}/usr/share/gnome-background-properties/prodaricos.xml
-install -D -m 0644 logo-gdm.png %{buildroot}/usr/share/prodaricos/pixmaps/logo-gdm.png
-install -D -m 0644 logo-gdm.svg %{buildroot}/usr/share/prodaricos/pixmaps/logo-gdm.svg
-install -D -m 0644 logo-login.png %{buildroot}/usr/share/prodaricos/pixmaps/logo-login.png
-install -D -m 0644 logo-login.svg %{buildroot}/usr/share/prodaricos/pixmaps/logo-login.svg
-install -D -m 0644 logo-grub.png %{buildroot}/usr/share/prodaricos/pixmaps/logo-grub.png
-install -D -m 0644 theme.txt %{buildroot}/usr/share/grub/themes/prodaricos/theme.txt
-install -D -m 0644 grub-logo.png %{buildroot}/usr/share/grub/themes/prodaricos/logo.png
-install -D -m 0644 grub-background.png %{buildroot}/usr/share/grub/themes/prodaricos/background.png
-install -D -m 0644 zz-prodaricos-background.gschema.override \
-  %{buildroot}/usr/share/glib-2.0/schemas/zz-prodaricos-background.gschema.override
+install -D -m 0644 wallpaper.png %{buildroot}/usr/share/backgrounds/prodaric/prodaric-default.png
+install -D -m 0644 wallpaper.svg %{buildroot}/usr/share/backgrounds/prodaric/prodaric-default.svg
+install -D -m 0644 prodaric.xml %{buildroot}/usr/share/gnome-background-properties/prodaric.xml
+install -D -m 0644 logo-gdm.png %{buildroot}/usr/share/prodaric/pixmaps/logo-gdm.png
+install -D -m 0644 logo-gdm.svg %{buildroot}/usr/share/prodaric/pixmaps/logo-gdm.svg
+install -D -m 0644 logo-login.png %{buildroot}/usr/share/prodaric/pixmaps/logo-login.png
+install -D -m 0644 logo-login.svg %{buildroot}/usr/share/prodaric/pixmaps/logo-login.svg
+install -D -m 0644 logo-grub.png %{buildroot}/usr/share/prodaric/pixmaps/logo-grub.png
+install -D -m 0644 theme.txt %{buildroot}/usr/share/grub/themes/prodaric/theme.txt
+install -D -m 0644 grub-logo.png %{buildroot}/usr/share/grub/themes/prodaric/logo.png
+install -D -m 0644 grub-background.png %{buildroot}/usr/share/grub/themes/prodaric/background.png
+install -D -m 0644 zz-prodaric-background.gschema.override \
+  %{buildroot}/usr/share/glib-2.0/schemas/zz-prodaric-background.gschema.override
 
 install -D -m 0644 logo-gdm.svg %{buildroot}/usr/share/fedora-logos/fedora_lightbackground.svg
 install -D -m 0644 logo-gdm.svg %{buildroot}/usr/share/fedora-logos/fedora_darkbackground.svg
@@ -101,18 +102,18 @@ done
 
 %files
 /etc/favicon.png
-/usr/share/backgrounds/prodaricos/prodaricos-default.png
-/usr/share/backgrounds/prodaricos/prodaricos-default.svg
-/usr/share/gnome-background-properties/prodaricos.xml
-/usr/share/prodaricos/pixmaps/logo-gdm.png
-/usr/share/prodaricos/pixmaps/logo-gdm.svg
-/usr/share/prodaricos/pixmaps/logo-login.png
-/usr/share/prodaricos/pixmaps/logo-login.svg
-/usr/share/prodaricos/pixmaps/logo-grub.png
-/usr/share/grub/themes/prodaricos/theme.txt
-/usr/share/grub/themes/prodaricos/logo.png
-/usr/share/grub/themes/prodaricos/background.png
-/usr/share/glib-2.0/schemas/zz-prodaricos-background.gschema.override
+/usr/share/backgrounds/prodaric/prodaric-default.png
+/usr/share/backgrounds/prodaric/prodaric-default.svg
+/usr/share/gnome-background-properties/prodaric.xml
+/usr/share/prodaric/pixmaps/logo-gdm.png
+/usr/share/prodaric/pixmaps/logo-gdm.svg
+/usr/share/prodaric/pixmaps/logo-login.png
+/usr/share/prodaric/pixmaps/logo-login.svg
+/usr/share/prodaric/pixmaps/logo-grub.png
+/usr/share/grub/themes/prodaric/theme.txt
+/usr/share/grub/themes/prodaric/logo.png
+/usr/share/grub/themes/prodaric/background.png
+/usr/share/glib-2.0/schemas/zz-prodaric-background.gschema.override
 /usr/share/fedora-logos/
 /usr/share/pixmaps/fedora-gdm-logo.png
 /usr/share/pixmaps/system-logo-white.png
@@ -126,6 +127,8 @@ done
 /usr/share/plymouth/themes/charge/
 
 %changelog
+* Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-3
+- Namespace prodaric (paths, XML, gschema); display Prodaric OS; Vendor Coderic Corporation
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-2
 - Sustituye system-logos: GDM watermark, Plymouth spinner y pixmaps Prodaric
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-1

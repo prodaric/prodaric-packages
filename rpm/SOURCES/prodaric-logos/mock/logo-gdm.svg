@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="ProdaricOS mock GDM logo">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Prodaric OS mock GDM logo"
+>
   <defs>
     <linearGradient id="mark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#fea032"/>

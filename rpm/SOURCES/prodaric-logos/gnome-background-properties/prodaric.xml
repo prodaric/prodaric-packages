@@ -2,8 +2,8 @@
 <!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
 <wallpapers>
   <wallpaper deleted="false">
-    <name>ProdaricOS</name>
-    <filename>/usr/share/backgrounds/prodaricos/prodaricos-default.png</filename>
+    <name>Prodaric OS</name>
+    <filename>/usr/share/backgrounds/prodaric/prodaric-default.png</filename>
     <options>zoom</options>
     <shade_type>solid</shade_type>
     <pcolor>#1a120c</pcolor>
