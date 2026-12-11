@@ -1,6 +1,6 @@
 Name:           prodaric-logos
 Version:        45
-Release:        3
+Release:        4
 Summary:        Logos y fondos de Prodaric OS (GDM, Plymouth, GRUB)
 License:        MIT
 URL:            https://github.com/prodaric/ProdaricOS
@@ -35,10 +35,9 @@ Conflicts:      fedora-logos
 Conflicts:      generic-logos
 
 %description
-Fondos, logos de GDM/login, watermark de Plymouth y tema GRUB de
-Prodaric OS. Provee system-logos y desplaza el paquete de logos del SO
-base. Los assets son provisionales; las rutas bajo /usr/share/prodaric/
-son estables.
+Wallpaper Workstation canónico de Prodaric OS, engranaje oficial en
+GDM/login/Plymouth y tema GRUB. Provee system-logos y desplaza el
+paquete de logos del SO base. Rutas estables bajo /usr/share/prodaric/.
 
 %prep
 cp -a %{SOURCE0} wallpaper.png
@@ -127,6 +126,8 @@ done
 /usr/share/plymouth/themes/charge/
 
 %changelog
+* Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-4
+- Wallpaper Workstation canónico; engranaje oficial en GDM, Plymouth y GRUB
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-3
 - Namespace prodaric (paths, XML, gschema); display Prodaric OS; Vendor Coderic Corporation
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-2

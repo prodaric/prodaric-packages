@@ -1,28 +1,33 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160" role="img" aria-label="Prodaric OS mock wallpaper">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3840 2160" role="img" aria-labelledby="prodaric-wp-title prodaric-wp-desc" focusable="false">
+  <title id="prodaric-wp-title">Prodaric OS</title>
+  <desc id="prodaric-wp-desc">Engranaje metálico y marca Prodaric OS sobre fondo geométrico oscuro con acento ámbar.</desc>
   <defs>
-    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1a120c"/>
-      <stop offset="55%" stop-color="#2a1a10"/>
-      <stop offset="100%" stop-color="#3d2412"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b1823"/>
+      <stop offset="50%" stop-color="#12151a"/>
+      <stop offset="100%" stop-color="#271b27"/>
     </linearGradient>
-    <linearGradient id="mark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fea032"/>
-      <stop offset="100%" stop-color="#fe7b05"/>
+    <linearGradient id="amber" x1="0" y1="0.4" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#fe7b05" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#fea032" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fec963" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="glow" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#fea032" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#fe7b05" stop-opacity="0"/>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8d8d8"/>
+      <stop offset="45%" stop-color="#f2f2f2"/>
+      <stop offset="55%" stop-color="#8a8a8a"/>
+      <stop offset="100%" stop-color="#c4c4c4"/>
     </linearGradient>
   </defs>
-  <rect width="3840" height="2160" fill="url(#sky)"/>
-  <circle cx="3200" cy="420" r="720" fill="url(#glow)"/>
-  <circle cx="480" cy="1760" r="560" fill="#fea032" fill-opacity="0.08"/>
-  <!-- Rounded-square stack mark (distinct from hexagon) -->
-  <g transform="translate(1680 780)">
-    <rect x="0" y="0" width="480" height="480" rx="96" fill="url(#mark)"/>
-    <rect x="96" y="288" width="288" height="64" rx="16" fill="#1a120c"/>
-    <rect x="96" y="192" width="208" height="64" rx="16" fill="#1a120c"/>
-    <rect x="96" y="96" width="128" height="64" rx="16" fill="#1a120c"/>
+  <rect width="3840" height="2160" fill="url(#bg)"/>
+  <path d="M0 1180 C 900 980, 1500 1380, 2100 1180 S 3200 980, 3840 1200 L 3840 1320 C 3000 1120, 2400 1480, 1700 1280 S 700 1100, 0 1300 Z" fill="url(#amber)"/>
+  <g fill="url(#metal)" transform="translate(1920 780) scale(1.35)">
+    <path d="M-48-210 h96 v52 h40 v-28 h72 v88 h-28 v40 h52 v96 h-52 v40 h28 v88 h-72 v-28 h-40 v52 h-96 v-52 h-40 v28 h-72 v-88 h28 v-40 h-52 v-96 h52 v-40 h-28 v-88 h72 v28 h40 z"/>
+    <circle r="118" fill="#121212"/>
+    <circle r="78" fill="url(#metal)"/>
+    <circle r="28" fill="#121212"/>
+    <rect x="-8" y="-78" width="16" height="42" rx="4" fill="#121212"/>
   </g>
+  <text x="1920" y="1280" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="120" font-weight="700" fill="#e8e8e8">Prodaric OS</text>
+  <text x="1920" y="1380" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="42" font-weight="500" letter-spacing="8" fill="#d6d3d1">THE PRODUCTIVITY WORKSTATION</text>
 </svg>
