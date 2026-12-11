@@ -10,3 +10,8 @@ picture-uri='file:///usr/share/backgrounds/prodaricos/prodaricos-default.png'
 picture-options='zoom'
 primary-color='#1a120c'
 secondary-color='#3d2412'
+
+[org.gnome.shell.extensions.background-logo]
+logo-file='/usr/share/prodaricos/pixmaps/logo-gdm.svg'
+logo-file-dark='/usr/share/prodaricos/pixmaps/logo-gdm.svg'
+logo-position='bottom-right'
