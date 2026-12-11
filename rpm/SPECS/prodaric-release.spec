@@ -1,6 +1,6 @@
 Name:           prodaric-release
 Version:        45
-Release:        16
+Release:        17
 Summary:        Identidad de ProdaricOS Workstation
 License:        MIT
 URL:            https://github.com/prodaric/ProdaricOS
@@ -31,6 +31,8 @@ install -D -m 0644 os-release %{buildroot}/usr/lib/os-release
 /usr/lib/os-release
 
 %changelog
+* Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-17
+- ID y DEFAULT_HOSTNAME pasan a prodaric (namespace de la casa)
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-16
 - Provides de identidad para 45-13/45-14 (compose con netinst/anaconda)
 
