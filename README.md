@@ -24,7 +24,7 @@ https://prodaric.github.io/prodaric-packages/45/$basearch/
 
 ```ini
 [prodaric]
-name=ProdaricOS — paquetes propios
+name=Prodaric OS — paquetes propios
 baseurl=https://prodaric.github.io/prodaric-packages/45/$basearch/
 enabled=1
 gpgcheck=0

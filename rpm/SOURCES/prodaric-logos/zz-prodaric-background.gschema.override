@@ -1,0 +1,17 @@
+[org.gnome.desktop.background]
+picture-uri='file:///usr/share/backgrounds/prodaric/prodaric-default.png'
+picture-uri-dark='file:///usr/share/backgrounds/prodaric/prodaric-default.png'
+picture-options='zoom'
+primary-color='#1a120c'
+secondary-color='#3d2412'
+
+[org.gnome.desktop.screensaver]
+picture-uri='file:///usr/share/backgrounds/prodaric/prodaric-default.png'
+picture-options='zoom'
+primary-color='#1a120c'
+secondary-color='#3d2412'
+
+[org.gnome.shell.extensions.background-logo]
+logo-file='/usr/share/prodaric/pixmaps/logo-gdm.svg'
+logo-file-dark='/usr/share/prodaric/pixmaps/logo-gdm.svg'
+logo-position='bottom-right'

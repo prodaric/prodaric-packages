@@ -15,12 +15,12 @@ cp -a "$LOGOS_SRC/mock/logo-gdm.svg" "$TOP/SOURCES/logo-gdm.svg"
 cp -a "$LOGOS_SRC/mock/logo-login.png" "$TOP/SOURCES/logo-login.png"
 cp -a "$LOGOS_SRC/mock/logo-login.svg" "$TOP/SOURCES/logo-login.svg"
 cp -a "$LOGOS_SRC/mock/logo-grub.png" "$TOP/SOURCES/logo-grub.png"
-cp -a "$LOGOS_SRC/gnome-background-properties/prodaricos.xml" "$TOP/SOURCES/prodaricos.xml"
+cp -a "$LOGOS_SRC/gnome-background-properties/prodaric.xml" "$TOP/SOURCES/prodaric.xml"
 cp -a "$LOGOS_SRC/grub-theme/theme.txt" "$TOP/SOURCES/theme.txt"
 cp -a "$LOGOS_SRC/grub-theme/logo.png" "$TOP/SOURCES/grub-logo.png"
 cp -a "$LOGOS_SRC/grub-theme/background.png" "$TOP/SOURCES/grub-background.png"
-cp -a "$LOGOS_SRC/zz-prodaricos-background.gschema.override" \
-  "$TOP/SOURCES/zz-prodaricos-background.gschema.override"
+cp -a "$LOGOS_SRC/zz-prodaric-background.gschema.override" \
+  "$TOP/SOURCES/zz-prodaric-background.gschema.override"
 magick "$LOGOS_SRC/mock/logo-gdm.png" -resize 160x160 \
   "$TOP/SOURCES/plymouth-watermark.png"
 magick "$LOGOS_SRC/mock/logo-gdm.png" -resize 149x149 \

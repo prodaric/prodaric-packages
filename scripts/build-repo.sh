@@ -37,7 +37,7 @@ cat > "$PAGES_DIR/index.html" <<HTML
 </head>
 <body>
 <h1>prodaric-packages</h1>
-<p>Fuente de paquetes individuales y canal DNF de ProdaricOS sobre Fedora ${FEDORA_RELEASE}. No es la imagen ISO.</p>
+<p>Fuente de paquetes individuales y canal DNF de Prodaric OS sobre Fedora ${FEDORA_RELEASE}. No es la imagen ISO.</p>
 <ul>
 <li><a href="prodaric.repo">prodaric.repo</a> — definición del repositorio</li>
 <li><a href="${FEDORA_RELEASE}/${BASEARCH}/">${FEDORA_RELEASE}/${BASEARCH}/</a> — paquetes y metadatos</li>
