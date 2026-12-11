@@ -32,12 +32,16 @@ gpgcheck=0
 
 ## Construir localmente
 
+Requiere `rpm-build`, `createrepo_c` e `ImageMagick` (`magick`) para derivar los PNG de GDM/Plymouth en `prodaric-logos`.
+
 ```bash
 ./scripts/build-rpms.sh
 ./scripts/build-repo.sh
 ```
 
 La salida Pages queda en `$COMPOSE_DIR/pages` (por defecto `/var/tmp/prodaric-packages-compose/pages`).
+
+El workflow `Publish DNF repo` instala esos mismos paquetes dentro de `fedora:45`. Si CI falla por `magick: command not found`, el compose de ISO puede usar el árbol local (`PRODARIC_LOCAL_REPO=…/pages/45/x86_64`) hasta republicar Pages.
 
 ## Relación con la distro
 
