@@ -21,6 +21,16 @@ cp -a "$LOGOS_SRC/grub-theme/logo.png" "$TOP/SOURCES/grub-logo.png"
 cp -a "$LOGOS_SRC/grub-theme/background.png" "$TOP/SOURCES/grub-background.png"
 cp -a "$LOGOS_SRC/zz-prodaricos-background.gschema.override" \
   "$TOP/SOURCES/zz-prodaricos-background.gschema.override"
+magick "$LOGOS_SRC/mock/logo-gdm.png" -resize 160x160 \
+  "$TOP/SOURCES/plymouth-watermark.png"
+magick "$LOGOS_SRC/mock/logo-gdm.png" -resize 149x149 \
+  "$TOP/SOURCES/system-gdm-logo.png"
+magick "$LOGOS_SRC/mock/logo-login.png" -resize 252x252 \
+  "$TOP/SOURCES/system-logo-white.png"
+magick "$LOGOS_SRC/mock/logo-gdm.png" -resize 146x145 \
+  "$TOP/SOURCES/charge-throbber.png"
+magick "$LOGOS_SRC/mock/logo-gdm.png" -resize 32x32 \
+  "$TOP/SOURCES/charge-progress.png"
 rpmbuild -ba \
   --define "_topdir $TOP" \
   "$TOP/SPECS/prodaric-release.spec"
